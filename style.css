@@ -46,6 +46,7 @@ header{
 .hero {
   color: #FFFFFF;
   text-align: center;
+  position: relative;
 }
 .hero h1{
   font-size: 4rem;
@@ -62,7 +63,9 @@ header{
 .register-btn .hero-section-register {
   padding: 15px 30px;
   font-size: 1.1rem;
-  margin-top: 30vh;
+  position: absolute;
+  top: 70%;
+  left: 45%;
 }
 
 /* hero ends */
