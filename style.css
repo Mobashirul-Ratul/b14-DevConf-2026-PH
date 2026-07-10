@@ -46,11 +46,13 @@ header{
 .hero {
   color: #FFFFFF;
   text-align: center;
-  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+ 
 }
 .hero h1{
   font-size: 4rem;
-  padding-top: 150px;
 }
 .hero h1 .italic{
   font-style: italic;
@@ -63,9 +65,7 @@ header{
 .register-btn .hero-section-register {
   padding: 15px 30px;
   font-size: 1.1rem;
-  position: absolute;
-  top: 70%;
-  left: 45%;
+  
 }
 
 /* hero ends */
@@ -114,14 +114,14 @@ header{
   display: grid;
   grid-template-columns: repeat(3,1fr);
   margin: 50px auto;
-  width:90vw;
+  width:80vw;
   gap: 20px;
   
   
  }
  .pricing-card{
    border: 0.2px solid rgb(216, 213, 213);
-   padding: 50px;
+   padding: 30px;
    border-radius: 7px;
    background-color: #F8F9FB;
   
@@ -140,7 +140,7 @@ header{
     margin-top: 30px;
   }
   .pricing-card ul li{
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     margin-left: 20px;
   }
  .pricing-card ul>li::marker{
